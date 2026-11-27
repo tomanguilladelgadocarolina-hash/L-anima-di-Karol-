@@ -130,15 +130,59 @@ text-shadow: 0 0 8px #fff0c2, 0 0 18px #d4af62;
     </p>
   </section>
 
-  <section id="poesie">
-    <div class="card">
-      <h2>Poesie gratuite</h2>
-      <p>
-        Leggi le mie poesie e lasciati trasportare
-        tra amore, dolore, speranza e rinascita.
-      </p>
-    </div>
-  </section>
+  
+<section id="richieste">
+  <div class="card">
+    <h2>Una poesia per te</h2>
+
+    <p>
+      Raccontami la tua storia.
+      Trasformerò le tue emozioni in una poesia
+      scritta personalmente da Karol.
+    </p>
+
+    <form id="poesiaForm">
+
+      <label>Il tuo nome</label>
+      <input type="text" id="nome" required
+      placeholder="Come ti chiami?">
+
+      <label>La tua email</label>
+      <input type="email" id="email" required
+      placeholder="La tua email">
+
+      <label>A chi è dedicata la poesia?</label>
+      <input type="text" id="destinatario" required
+      placeholder="Es. mamma, marito, figlia...">
+
+      <label>Per quale occasione?</label>
+      <input type="text" id="occasione" required
+      placeholder="Compleanno, amore, anniversario...">
+
+      <label>Raccontami la persona o la storia</label>
+      <textarea id="storia" required
+      placeholder="Descrivi le emozioni e i ricordi..."
+      rows="5"></textarea>
+
+      <label>Quale emozione vuoi trasmettere?</label>
+      <select id="emozione" required>
+        <option value="">Scegli un'emozione</option>
+        <option>Amore</option>
+        <option>Commozione</option>
+        <option>Gratitudine</option>
+        <option>Nostalgia</option>
+        <option>Speranza</option>
+        <option>Rinascita</option>
+      </select>
+
+      <button type="submit" class="button">
+        Invia la mia richiesta
+      </button>
+
+    </form>
+  </div>
+</section>
+
 
   <section id="acquisti">
     <div class="card">
