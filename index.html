@@ -2,122 +2,175 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#080808">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#a85d70">
 <link rel="manifest" href="manifest.webmanifest">
-  <title>Emozioni Rimate - L'anima di Karol</title>
 
-  <style>
-    * {
-      box-sizing: border-box;
-    }
+<title>Emozioni Rimate - L'anima di Karol</title>
 
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {background: linear-gradient(135deg, #b76e79, #d9a0a8, #a85d70, #e6b8bd);
-color: #fff8f5;
-      
-   background-attachment: fixed;
-background-size: 300% 300%;
-animation: rosaGlow 12s ease infinite; }@keyframes rosaGlow {
-  0% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
-  100% { background-position: 0% 50%; }
+<style>
+* {
+  box-sizing: border-box;
 }
 
-    header {
-      padding: 65px 20px;
-      background: linear-gradient(135deg, #20180c, #050505);
-      border-bottom: 2px solid #c5a15a;
-    }
+html {
+  scroll-behavior: smooth;
+}
 
-    header h1 {
-      color: #d4af62;
-text-shadow: 0 0 8px #fff0c2, 0 0 18px #d4af62;
-      font-size: 34px;
-      letter-spacing: 3px;
-    }
+body {
+  margin: 0;
+  background: linear-gradient(135deg,#b76e79,#d9a0a8,#a85d70,#e6b8bd);
+  background-size: 300% 300%;
+  background-attachment: fixed;
+  animation: rosaGlow 12s ease infinite;
+  color: #fff8f5;
+  font-family: Georgia, serif;
+}
 
-    header p {
-      color: #e8d8b5;
-      font-style: italic;
-    }
+@keyframes rosaGlow {
+  0% {background-position:0% 50%;}
+  50% {background-position:100% 50%;}
+  100% {background-position:0% 50%;}
+}
 
-    nav {
-      padding: 18px 10px;
-      background: #151515;
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 20px;
-    }
+header {
+  padding: 55px 20px;
+  text-align: center;
+  background: linear-gradient(135deg,#20180c,#050505);
+  border-bottom: 2px solid #c5a15a;
+}
 
-    nav a {
-      color: #d8b66e;
-      text-decoration: none;
-      font-size: 14px;
-    }
+header h1 {
+  color: #d4af62;
+  text-shadow: 0 0 8px #fff0c2,0 0 18px #d4af62;
+  font-size: 32px;
+  letter-spacing: 3px;
+}
 
-    section {
-      padding: 35px 18px;
-    }
+header h2 {
+  color: #e8d8b5;
+}
 
-    h2 {
-      color: #d8b66e;
-    }
+header p {
+  color: #e8d8b5;
+  font-style: italic;
+}
 
-    .card {
-      max-width: 520px;
-      margin: 20px auto;
-      padding: 25px;
-      background: #151515;
-      border: 1px solid #a98749;
-      border-radius: 12px;
-    }
+nav {
+  padding: 18px 10px;
+  background: #151515;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+}
 
-    .card p {
-      line-height: 1.7;
-    }
+nav a {
+  color: #d8b66e;
+  text-decoration: none;
+  font-size: 14px;
+}
 
-    .button {
-      display: inline-block;
-      padding: 12px 24px;
-      margin-top: 12px;
-      background: #d8b66e;
-      color: #080808;
-      text-decoration: none;
-      border-radius: 25px;
-      font-weight: bold;
-    }
+nav a:hover {
+  color: white;
+}
 
-    footer {
-      padding: 25px;
-      border-top: 1px solid #a98749;
-      color: #d8b66e;
-      font-size: 13px;
-    }
-  </style>
+section {
+  padding: 35px 18px;
+  scroll-margin-top: 15px;
+}
+
+h2 {
+  color: #d8b66e;
+}
+
+.card {
+  max-width: 520px;
+  margin: 20px auto;
+  padding: 25px;
+  background: #151515;
+  border: 1px solid #c5a15a;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px #0003;
+}
+
+.card p {
+  line-height: 1.7;
+}
+
+label {
+  display: block;
+  margin-top: 17px;
+  margin-bottom: 7px;
+  color: #e5c987;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #a98749;
+  border-radius: 8px;
+  background: #252020;
+  color: white;
+  font-family: inherit;
+  font-size: 15px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+input:focus, textarea:focus, select:focus {
+  outline: 2px solid #d8b66e;
+}
+
+.button {
+  display: inline-block;
+  padding: 13px 24px;
+  margin-top: 20px;
+  background: #d8b66e;
+  color: #080808;
+  text-decoration: none;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: #f0d79d;
+}
+
+footer {
+  padding: 25px;
+  text-align: center;
+  border-top: 1px solid #a98749;
+  color: #d8b66e;
+  font-size: 13px;
+  background: #151515;
+}
+</style>
 </head>
 
 <body>
 
-  <header id="home">
-    <h1>EMOZIONI RIMATE</h1>
-    <h2>L'ANIMA DI KAROL</h2>
-    <p>Parole che nascono dal cuore e arrivano all'anima.</p>
-  </header>
+<header id="home">
+  <h1>EMOZIONI RIMATE</h1>
+  <h2>L'ANIMA DI KAROL</h2>
+  <p>Parole che nascono dal cuore e arrivano all'anima.</p>
+</header>
 
-  <nav>
-    <a href="#poesie">Poesie gratuite</a>
-    <a href="#acquisti">Acquista</a>
-    <a href="#libri">I miei libri</a>
-    <a href="#richieste">Una poesia per te</a>
-  </nav>
+<nav>
+  <a href="#poesie">Poesie gratuite</a>
+  <a href="#acquisti">Acquista</a>
+  <a href="#libri">I miei libri</a>
+  <a href="#richieste">Una poesia per te</a>
+</nav>
 
-  <section>
+<section>
+  <div class="card">
     <h2>Benvenuti nel mio mondo</h2>
     <p>
       Un luogo dove le emozioni diventano parole,
@@ -128,9 +181,52 @@ text-shadow: 0 0 8px #fff0c2, 0 0 18px #d4af62;
       Carolina Tomanguilla Delgado<br>
       <strong>C.T.D.</strong>
     </p>
-  </section>
+  </div>
+</section>
 
-  
+<section id="poesie">
+  <div class="card">
+    <h2>Poesie gratuite</h2>
+    <p>
+      Leggi le mie poesie e lasciati trasportare
+      tra amore, dolore, speranza e rinascita.
+    </p>
+    <p>
+      Presto troverai qui le poesie gratuite
+      di Karol.
+    </p>
+  </div>
+</section>
+
+<section id="acquisti">
+  <div class="card">
+    <h2>Acquista le poesie</h2>
+    <p>
+      Scopri le poesie e le raccolte disponibili
+      per la lettura e l'acquisto.
+    </p>
+    <p>
+      Il catalogo digitale è in preparazione.
+      Torna presto per scoprire le novità.
+    </p>
+  </div>
+</section>
+
+<section id="libri">
+  <div class="card">
+    <h2>I miei libri</h2>
+    <h3>L'ANIMA DI KAROL</h3>
+    <p>
+      Poesie di donne, amore e rinascita.
+      Una raccolta di emozioni, ferite,
+      sentimenti e speranza.
+    </p>
+    <p>
+      Il libro è in preparazione.
+    </p>
+  </div>
+</section>
+
 <section id="richieste">
   <div class="card">
     <h2>Una poesia per te</h2>
@@ -141,30 +237,41 @@ text-shadow: 0 0 8px #fff0c2, 0 0 18px #d4af62;
       scritta personalmente da Karol.
     </p>
 
+    <p>
+      Ogni poesia personalizzata sarà scritta
+      personalmente da Carolina.
+    </p>
+
     <form id="poesiaForm">
 
-      <label>Il tuo nome</label>
+      <label for="nome">Il tuo nome</label>
       <input type="text" id="nome" required
       placeholder="Come ti chiami?">
 
-      <label>La tua email</label>
+      <label for="email">La tua email</label>
       <input type="email" id="email" required
       placeholder="La tua email">
 
-      <label>A chi è dedicata la poesia?</label>
+      <label for="destinatario">
+        A chi è dedicata la poesia?
+      </label>
       <input type="text" id="destinatario" required
-      placeholder="Es. mamma, marito, figlia...">
+      placeholder="Mamma, marito, figlia...">
 
-      <label>Per quale occasione?</label>
+      <label for="occasione">Per quale occasione?</label>
       <input type="text" id="occasione" required
       placeholder="Compleanno, amore, anniversario...">
 
-      <label>Raccontami la persona o la storia</label>
-      <textarea id="storia" required
-      placeholder="Descrivi le emozioni e i ricordi..."
-      rows="5"></textarea>
+      <label for="storia">
+        Raccontami la persona o la storia
+      </label>
+      <textarea id="storia" required rows="5"
+      placeholder="Descrivi le emozioni e i ricordi..."></textarea>
 
-      <label>Quale emozione vuoi trasmettere?</label>
+      <label for="emozione">
+        Quale emozione vuoi trasmettere?
+      </label>
+
       <select id="emozione" required>
         <option value="">Scegli un'emozione</option>
         <option>Amore</option>
@@ -175,6 +282,12 @@ text-shadow: 0 0 8px #fff0c2, 0 0 18px #d4af62;
         <option>Rinascita</option>
       </select>
 
+      <p>
+        <strong>Prezzo indicativo: 25 €</strong><br>
+        Il pagamento sarà concordato dopo la conferma
+        della richiesta.
+      </p>
+
       <button type="submit" class="button">
         Invia la mia richiesta
       </button>
@@ -183,56 +296,48 @@ text-shadow: 0 0 8px #fff0c2, 0 0 18px #d4af62;
   </div>
 </section>
 
+<footer>
+  Emozioni Rimate - L'anima di Karol<br>
+  © 2026 Carolina Tomanguilla Delgado<br>
+  Firma d'autrice: C.T.D.
+</footer>
 
-  <section id="acquisti">
-    <div class="card">
-      <h2>Acquista le poesie</h2>
-      <p>
-        Scopri le poesie e le raccolte disponibili
-        per la lettura e l'acquisto.
-      </p>
-    </div>
-  </section>
-
-  <section id="libri">
-    <div class="card">
-      <h2>I miei libri</h2>
-      <h3>L'ANIMA DI KAROL</h3>
-      <p>
-        Una raccolta di emozioni, ferite,
-        sentimenti e rinascita.
-      </p>
-    </div>
-  </section>
-
-  <section id="richieste">
-    <div class="card">
-      <h2>Una poesia per te</h2>
-      <p>
-        Raccontami a chi è dedicata la poesia,
-        quale occasione vuoi celebrare e quale
-        emozione desideri trasmettere.
-      </p>
-      <p>
-        Ogni poesia personalizzata sarà scritta
-        personalmente da Carolina.
-      </p>
-      <p>Presto sarà possibile inviare la propria richiesta.</p>
-    </div>
-  </section>
-
-  <footer>
-    Emozioni Rimate - L'anima di Karol<br>
-    © 2026 Carolina Tomanguilla Delgado<br>
-    Firma d'autrice: C.T.D.
-  </footer>
 <script>
+document.getElementById("poesiaForm")
+.addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const nome = document.getElementById("nome").value;
+  const email = document.getElementById("email").value;
+  const destinatario = document.getElementById("destinatario").value;
+  const occasione = document.getElementById("occasione").value;
+  const storia = document.getElementById("storia").value;
+  const emozione = document.getElementById("emozione").value;
+
+  const oggetto = encodeURIComponent(
+    "Richiesta poesia personalizzata"
+  );
+
+  const messaggio = encodeURIComponent(
+    "Nome: " + nome +
+    "\nEmail: " + email +
+    "\nDedicata a: " + destinatario +
+    "\nOccasione: " + occasione +
+    "\nStoria: " + storia +
+    "\nEmozione: " + emozione
+  );
+
+  window.location.href =
+    "mailto:Lanimadikarol@libero.it?subject=" +
+    oggetto + "&body=" + messaggio;
+});
+
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", () => {
     navigator.serviceWorker.register("./sw.js");
   });
 }
 </script>
+
 </body>
 </html>
- 
